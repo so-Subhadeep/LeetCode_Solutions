@@ -93,6 +93,7 @@ The focus is on understanding the problem, finding an efficient approach, and wr
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Greedy
@@ -162,6 +163,7 @@ The focus is on understanding the problem, finding an efficient approach, and wr
 | [2243-calculate-digit-sum-of-a-string](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |
@@ -274,6 +276,7 @@ The focus is on understanding the problem, finding an efficient approach, and wr
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
