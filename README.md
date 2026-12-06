@@ -176,6 +176,7 @@ The focus is on understanding the problem, finding an efficient approach, and wr
 | [0035-search-insert-position](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0045-jump-game-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -340,6 +341,7 @@ The focus is on understanding the problem, finding an efficient approach, and wr
 | [0017-letter-combinations-of-a-phone-number](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0040-combination-sum-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/so-Subhadeep/LeetCode_Solutions/tree/master/1096-brace-expansion-ii) |
